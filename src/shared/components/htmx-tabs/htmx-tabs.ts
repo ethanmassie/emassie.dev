@@ -90,6 +90,8 @@ export class HtmxTabsElement extends LitElement {
 
     if (!this._outletElement) {
       this._outletElement = document.createElement('div');
+      // fix invisible outlet on ladybird
+      this._outletElement.style.display = 'flex';
       this._outletElement.slot = 'outlet';
     }
 
